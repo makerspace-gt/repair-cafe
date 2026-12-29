@@ -1,1 +1,27 @@
-ticket,event_date,eventid,category,category_name,item_type,brand,model,age,problem,repair_status,next_steps,spare_parts,barrier
+﻿ticket,event_date,eventid,category,category_name,item_type,brand,model,age,problem,repair_status,next_steps,spare_parts,barrier
+171328,2024-01-06,msg#171501_2024-01-06,7,Watch/clock,Wecker,Braun,,,Die Weckfunktion des Weckers funktioniert nicht mehr. Ein Kontakt wurde wiederhergestellt. Konnte repariert werden.,Fixed,,,
+171391,2024-01-06,msg#171501_2024-01-06,10,Coffee maker,Kaffeevollautomat,De'Longhi,Magnifica S,,"Kaffeemehl kommt oben aus dem Pulverfach der Kaffeemaschine statt in die Brüheinheit. Nachdem die Brühgruppe verfahren wurde, funktioniert das Gerät wieder. Konnte repariert werden.",Fixed,,,
+171404,2024-01-06,msg#171501_2024-01-06,10,Coffee maker,Siebträgermaschine,,,,"Kurzschluss in der Espressomaschine. Beim Einschalten löst der Schutzschalter aus. Das Ersatzteil ist zu teuer, daher konnte das Gerät nicht repariert werden.",End of life,,,Spare parts too expensive
+171406,2024-01-06,msg#171501_2024-01-06,50,Misc,Personenwaage,,,,Ein Fuß der Personenwaage ist nach einem Sturz ausgebrochen. Die Waage konnte nicht repariert werden.,End of life,,,
+171409,2024-01-06,msg#171501_2024-01-06,34,TV and gaming-related accessories,Soundbar,JBL,Bar Studio,7,Die Soundbar geht nicht an. Es muss ein Ersatzteil besorgt werden.,Repairable,More time needed,,
+171413,2024-01-06,msg#171501_2024-01-06,46,Misc,Wäschetrockner,,,,Der Trockner geht nach dem Trocknen nicht von alleine aus. Möglicherweise ist der Endschalter defekt. Das Gerät ist zu stark abgenutzt. Konnte nicht repariert werden.,End of life,,,
+171485,2024-01-06,msg#171501_2024-01-06,37,Fan,Heizlüfter,,,,Der Defekt des Heizlüfters ist nicht näher beschrieben. Der Heizlüfter konnte nicht repariert werden.,End of life,,,
+171500,2024-01-06,msg#171501_2024-01-06,45,Vacuum,Staubsauger,,,,Der Staubsauger schaltet nach ein paar Minuten Betrieb ab. Konnte repariert werden.,Fixed,,,
+171504,2024-01-06,msg#171501_2024-01-06,42,Small kitchen item,Waffeleisen,,,3,Das Waffeleisen heizt nicht mehr auf. Das Ersatzteil ist zu teuer.,End of life,,,Spare parts too expensive
+171511,2024-01-06,msg#171501_2024-01-06,29,Hi-Fi integrated,Musikanlage,,,,Kassetten- und CD-Wiedergabe des Kombigeräts funktionieren nicht mehr. Das Gerät darf nicht mehr genutzt werden.,End of life,,,
+171512,2024-01-06,msg#171501_2024-01-06,42,Small kitchen item,Handmixer,,,,"Das Kabel des Handmixers ist vermutlich an der Stelle, wo es ins Gerät übergeht, gebrochen. Konnte repariert werden.",Fixed,,,
+171514,2024-01-06,msg#171501_2024-01-06,46,Misc,"Lattenrost, elektrisch",,,,Die Knöpfe der Fernbedienung des elektrischen Lattenrosts funktionieren nicht mehr. Die Fernbedienung wurde gereinigt. Konnte repariert werden.,Fixed,,,
+171517,2024-01-06,msg#171501_2024-01-06,10,Coffee maker,Kaffeemaschine,Braun,,,Die Pumpe der Kaffeemaschine ist defekt. Konnte repariert werden.,Fixed,,,
+171518,2024-01-06,msg#171501_2024-01-06,35,Aircon/dehumidifier,Luftentfeuchter,,,,Das Kabel des Luftentfeuchters hat einen Bruch. Das Ersatzkabel wurde ausgetauscht. Konnte repariert werden.,Fixed,,,
+171520,2024-01-06,msg#171501_2024-01-06,7,Watch/clock,Uhr,,,,Die Karte der Stechuhr klemmt. Die Karte wurde richtig eingesteckt. Konnte repariert werden.,Fixed,,,
+171521,2024-01-06,msg#171501_2024-01-06,36,Decorative or safety lights,Schwibbogen,,,,"Das elektrische Adventslicht, das zu Advent ins Fenster gestellt wird, funktioniert nicht mehr. Es muss ein Ersatzteil besorgt werden.",Repairable,More time needed,,
+171522,2024-01-06,msg#171501_2024-01-06,41,Power tool,Tauchpumpe,,,,Der Elektroanschluss der Tauchpumpe ist defekt. Konnte repariert werden.,Fixed,,,
+171525,2024-01-06,msg#171501_2024-01-06,39,Kettle,Wasserkocher,,,,Der Wasserkocher hatte einen Wackelkontakt. Konnte repariert werden.,Fixed,,,
+171526,2024-01-06,msg#171501_2024-01-06,40,Lamp,Tischlampe,,,,In der Tischlampe wird das Licht über eine Scheibe gestreut. Konnte repariert werden.,Fixed,,,
+171528,2024-01-06,msg#171501_2024-01-06,8,Sewing machine,Nähmaschine,BERNINA,,,Die Fadenspannung der Nähmaschine funktioniert nicht mehr. Der Unterfaden wurde gespannt. Konnte repariert werden.,Fixed,,,
+171553,2024-01-06,msg#171501_2024-01-06,32,Portable radio,Radio,,,,Das Potentiometer des Radios ist schwergängig. Es wurde geölt. Konnte repariert werden.,Fixed,,,
+171556,2024-01-06,msg#171501_2024-01-06,46,Misc,Telefon,,,,Keine Details zum Defekt des Telefons bekannt. Der Fehler konnte nicht gefunden werden.,End of life,,,
+171560,2024-01-06,msg#171501_2024-01-06,42,Small kitchen item,Küchenmaschine,Bosch,,,"Die Küchenmaschine läuft nicht, wenn die Schüssel eingesetzt wird. Der Schalter war defekt und wurde repariert.",Fixed,,,
+171561,2024-01-06,msg#171501_2024-01-06,41,Power tool,Rasentrimmer,,,,Der Akku des Rasentrimmers war defekt. Der Akku wurde ersetzt. Konnte repariert werden.,Fixed,,,
+171567,2024-01-06,msg#171501_2024-01-06,29,Hi-Fi integrated,Musikanlage,,,30,Das CD-Laufwerk der Musikanlage ist defekt. Konnte repariert werden.,Fixed,,,
+171572,2024-01-06,msg#171501_2024-01-06,10,Coffee maker,Kaffeemaschine,,,,Die Kaffeemaschine pumpt kein Wasser mehr. Konnte repariert werden.,Fixed,,,
