@@ -1,2 +1,3 @@
 ﻿id,data_provider,country,partner_product_category,product_category,product_category_id,brand,year_of_manufacture,product_age,repair_status,repair_barrier_if_end_of_life,group_identifier,event_date,problem,record_date,url
+msg#171827_2024-08-03,makerspace-gt,DEU,Luftpumpe,Unpowered - Bicycle,0,,,,End of life,,17503,2024-08-03,"Keine Details zum Defekt bekannt. Das Gerät ist unvollständig, daher konnte es nicht repariert werden.",2026-12-29,https://helpdesk.makerspace-gt.de/#ticket/zoom/1941
 msg#171406_2024-01-06,makerspace-gt,DEU,Personenwaage,Unpowered - Household,0,,,,End of life,,17503,2024-01-06,Ein Fuß der Personenwaage ist nach einem Sturz ausgebrochen. Die Waage konnte nicht repariert werden.,2026-12-29,https://helpdesk.makerspace-gt.de/#ticket/zoom/1519
